@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Tool outputs (generated when you run the tools)
+scan_results.txt
+wordlist.txt
+*.log
+baseline.json
+state.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
