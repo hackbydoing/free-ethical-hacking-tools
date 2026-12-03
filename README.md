@@ -8,6 +8,17 @@ Built for **beginners learning ethical hacking on their own lab machines** — y
 > ⚖️ **The one rule: your machines, your network, your websites.**
 > Every tool here is for systems you **own** or have **written permission** to test. Scanning, probing, or cracking anything that isn't yours is illegal in most places and is not what this repo teaches. Ethical hacking starts with permission — that's the whole profession.
 
+## 🎓 Learn ethical hacking hands-on (free)
+
+Reading tools is step one — **doing** is where it sticks. These scripts come from
+[Hackbydoing Academy](https://hackbydoing.com/), where the same skills are taught as
+guided, hands-on labs on simulated networks:
+
+- 🗺️ **Start with the roadmap:** [Learn Ethical Hacking — the beginner's step-by-step guide](https://hackbydoing.com/learn-ethical-hacking.html)
+- ⌨️ **Try a free lab in your browser:** [Free Nmap Lab — the top 25 Nmap commands, hands-on](https://hackbydoing.com/nmap-lab.html)
+- 📖 **Every tool explained:** [129 free tool guides — every flag in plain English](https://hackbydoing.com/guides/)
+- 🚩 **The full academy:** [hackbydoing.com](https://hackbydoing.com/) — 185 hands-on labs, from absolute zero to job-ready.
+
 ## 🚀 Quick start
 
 ```bash
