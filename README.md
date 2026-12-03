@@ -8,16 +8,20 @@ Built for **beginners learning ethical hacking on their own lab machines** — y
 > ⚖️ **The one rule: your machines, your network, your websites.**
 > Every tool here is for systems you **own** or have **written permission** to test. Scanning, probing, or cracking anything that isn't yours is illegal in most places and is not what this repo teaches. Ethical hacking starts with permission — that's the whole profession.
 
-## 🎓 Learn ethical hacking hands-on (free)
+## 🎓 Learn the skills behind these tools — free, in your browser
 
-Reading tools is step one — **doing** is where it sticks. These scripts come from
-[Hackbydoing Academy](https://hackbydoing.com/), where the same skills are taught as
-guided, hands-on labs on simulated networks:
+These tools are the *practice set*. The lessons that teach you what they do,
+why they work, and how defenders catch them live at
+**[Hackbydoing Academy](https://hackbydoing.com)**:
 
 - 🗺️ **Start with the roadmap:** [Learn Ethical Hacking — the beginner's step-by-step guide](https://hackbydoing.com/learn-ethical-hacking.html)
-- ⌨️ **Try a free lab in your browser:** [Free Nmap Lab — the top 25 Nmap commands, hands-on](https://hackbydoing.com/nmap-lab.html)
-- 📖 **Every tool explained:** [129 free tool guides — every flag in plain English](https://hackbydoing.com/guides/)
-- 🚩 **The full academy:** [hackbydoing.com](https://hackbydoing.com/) — 185 hands-on labs, from absolute zero to job-ready.
+- 🆓 **[Free in-browser nmap lab](https://hackbydoing.com/nmap-lab.html)** — run your first scan in a simulated network, zero install
+- 🆓 **[Free guided hunts](https://hackbydoing.com/free-hunts.html)** — bug-bounty-style challenges with step-by-step guidance
+- 🆓 **[129 plain-English tool guides](https://hackbydoing.com/guides/)** — nmap, Wireshark, Hydra, John, sqlmap and more, every flag explained
+- 🆓 **[Free cheat sheets](https://hackbydoing.com/downloads.html)** — the 6 PRO sheets (cybersecurity checklist, Python, Kali, escalation, scope, spotting)
+- 🎓 **The full academy** — 185 hands-on rooms, 8 learning paths, and a SOC Attack Simulator. Founding rate $9.99/mo for the first 500 members.
+
+**Start with the tools here → understand them in the guides → master them in the labs.**
 
 ## 🚀 Quick start
 
